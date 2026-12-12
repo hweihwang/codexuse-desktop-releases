@@ -1,76 +1,75 @@
 <p align="center">
-  <a href="https://codexuse.com">
-    <img src=".github/assets/banner.png" width="880" alt="CodexUse. All your Codex accounts, side by side on your Mac.">
-  </a>
+  <img src=".github/assets/banner.png" width="880" alt="CodexUse 8.1 — Your Codex desk on Mac. Every ChatGPT account, one pool.">
+</p>
+
+<h1 align="center">CodexUse</h1>
+
+<p align="center">
+  <strong>Your Codex desk on Mac. Every ChatGPT account, one pool.</strong><br>
+  Free Apple Silicon Mac app built around a decision-first Desk with docked Captain, live Codex worker Sessions in isolated git worktrees, and a local ChatGPT Account Pool for the Codex coding agent.
 </p>
 
 <p align="center">
-  <a href="https://github.com/hweihwang/codexuse-desktop-releases/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/hweihwang/codexuse-desktop-releases?style=flat-square&label=release&labelColor=0c0e18&color=4c8dff"></a>
-  <img alt="macOS" src="https://img.shields.io/badge/desktop-macOS-4c8dff?style=flat-square&labelColor=0c0e18">
-  <img alt="7-day full trial" src="https://img.shields.io/badge/trial-7%20days%2C%20every%20feature-3dd68c?style=flat-square&labelColor=0c0e18">
+  <a href="https://github.com/hweihwang/codexuse-desktop-releases/releases/latest/download/stable-macos-arm64-CodexUse.dmg"><strong>Download for Apple Silicon Mac (Free)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://codexuse.com/">Website</a>
+  &nbsp;·&nbsp;
+  <a href="https://codexuse.com/docs/getting-started/">Docs</a>
+  &nbsp;·&nbsp;
+  <a href="https://codexuse.com/releases/">Release notes</a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/hweihwang/codexuse-desktop-releases/releases/latest/download/stable-macos-arm64-CodexUse.dmg"><b>Download for Mac</b></a> ·
-  <a href="https://codexuse.com"><b>Website</b></a> ·
-  <a href="https://codexuse.com/docs/"><b>Docs</b></a>
-</p>
-
-All your Codex accounts, side by side on your Mac. Personal, work and Business workspaces each get their own window of the official Codex app. CodexUse shows which account has headroom, and you keep working when one runs out.
-
-This repository holds the public downloads and the issue tracker. It does not contain the app source. CodexUse is independent and not affiliated with OpenAI.
-
-<p align="center">
-  <a href="https://codexuse.com/#film">
-    <img src=".github/assets/film-poster.jpg" width="880" alt="Watch the CodexUse film">
-  </a>
-  <br>
-  <sub><a href="https://codexuse.com/#film">Watch the film</a></sub>
-</p>
-
-## Accounts: every account in its own home
+## Desk & docked Captain
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/accounts-dark.png">
-  <img src=".github/assets/accounts-light.png" width="880" alt="CodexUse Accounts: OpenAI and custom-model accounts with status words, headroom, and refill timers.">
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/desk-dark.png">
+  <img src=".github/assets/desk-light.png" width="880" alt="CodexUse 8.1 Desk showing tasks grouped by Needs you, Tracking, Waiting on others, and Later beside the docked Captain chat.">
 </picture>
 
-- **One Codex window per account**, side by side. Open starts it, Show brings it to the front, and no account signs another out.
-- **Status in one word:** Open, Busy, Ready, Low, Needs sign-in, Needs setup.
-- **Headroom and refill timers** as Codex reports them. CodexUse can start refill timers automatically with a short background request; that does not add quota or speed up refill times.
-- **Auto-roll** moves new work to the next account below a threshold you set. It does not move a running conversation.
-- **Find task** searches local Codex tasks across accounts and opens each one in the account that owns it.
-- **Shared Codex defaults** with small per-account overrides.
+- **Only what needs your decision:** tasks stay calmly in *Tracking*, *Waiting on others*, or *Later* until a judgment call or one-way door (push, deploy, reply) rises to **Needs you**.
+- **One-click decisions with 4-second undo:** each card highlights the recommended choice and gives you four seconds to undo before Captain dispatches it.
+- **Captain always docked:** press `/` anywhere to ask for a brief, queue work, or split a task into parallel Codex workers running in isolated git worktrees.
 
-## For agents
+## Live Codex worker Sessions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/computer-use-dark.png">
-  <img src=".github/assets/computer-use-light.png" width="880" alt="CodexUse Computer Use: the runtime is ready and the server is added to Claude Code and OMP.">
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/sessions-dark.png">
+  <img src=".github/assets/sessions-light.png" width="880" alt="CodexUse 8.1 Sessions view showing running and recent Codex workers beside the live worker session inspector.">
 </picture>
 
-- **Computer Use** lets Claude Code, OMP, and other MCP agents control Mac apps through OpenAI's Computer Use runtime, and open websites in CodexUse's agent browser: Google Chrome with its own profile, running in the background so it never touches your windows. Import cookies from your browser so agents start signed in. Their own model decides every action, and CodexUse approves each app and site for them, so there are no approval prompts. Add the server only to agents you trust. CodexUse → Computer Use installs the runtime, copying it from ChatGPT or Codex Desktop when you have one. It needs Apple Silicon macOS, and Google Chrome for websites. This is not an official OpenAI integration, and the runtime can change with any OpenAI update.
-- **Model Providers** run OpenRouter, DeepSeek, Groq, or a local model inside the Codex app as their own account. You pay the provider directly, and dictation and browser control are unavailable on them.
-- **Account Pool** (advanced) serves selected accounts to another OpenAI-compatible app as one local API, with load balancing and failover. It runs on your computer and does not raise any account's limit.
+- **Isolated git worktrees:** parallel Codex workers run on separate branches without colliding on your active checkout.
+- **Direct steering:** inspect live tool progress, edited files, and full output, or steer/stop any session from the right inspector.
+
+## ChatGPT Account Pool for Codex
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/pool-dark.png">
+  <img src=".github/assets/pool-light.png" width="880" alt="CodexUse 8.1 Account Pool showing Stay until limit selection, four ChatGPT Pro accounts with 5H and 7D usage, and Active indicator.">
+</picture>
+
+- **Three selection modes:** choose **Stay until limit** (default), **Most headroom**, or **Priority order**. Ongoing conversations stay pinned to their account until OpenAI refuses it.
+- **Live 5H and 7D headroom:** see every account's status dot, Active pill, reset timestamp, and tabular 5H/7D usage. Drag rows to reorder priority or click **Import ~/.codex** to bring in an existing login.
+- **Optional terminal routing:** under **Pool → Advanced**, route plain `codex` in Terminal through the same local Mac pool with a live preview of `~/.codex/config.toml`.
+- **100% local and honest:** runs strictly on your Mac across ChatGPT accounts you already own. No OpenAI API key required, no tokens leave your machine, and OpenAI's plan limits and terms still apply to every account.
 
 ## Download and install
 
-Requires macOS 13 or later on Apple Silicon. Download [`stable-macos-arm64-CodexUse.dmg`](https://github.com/hweihwang/codexuse-desktop-releases/releases/latest/download/stable-macos-arm64-CodexUse.dmg) or run `brew install --cask hweihwang/codexuse/codexuse`. The app updates itself; Homebrew installs update with `brew upgrade --cask codexuse`. Intel Macs are not supported.
+Requires **macOS 13 or later on Apple Silicon (M1 or newer)**. Intel Macs are not supported.
 
-On macOS, open the disk image and drag CodexUse into Applications. If macOS reports a damaged or unverified download, stop and follow the [troubleshooting guide](https://codexuse.com/docs/troubleshooting/). Do not turn off macOS security checks.
+```bash
+brew install --cask hweihwang/codexuse/codexuse
+```
 
-CodexUse also runs on Windows 11 x64 and Ubuntu 24.04 with fewer features: one Codex window per account, Auto-roll, Find task, and Computer Use need macOS. The packages are on the [releases page](https://github.com/hweihwang/codexuse-desktop-releases/releases/latest), and [platform support](https://codexuse.com/docs/desktop/) lists what runs where. The separate [CLI](https://codexuse.com/docs/cli/) installs with `npm install -g codexuse-cli`; it does not have every desktop feature.
+Or download [`stable-macos-arm64-CodexUse.dmg`](https://github.com/hweihwang/codexuse-desktop-releases/releases/latest/download/stable-macos-arm64-CodexUse.dmg), open the disk image, and drag **CodexUse.app** into Applications. The app includes signed, notarized automatic updates.
 
-OpenAI accounts sign in with the Codex CLI OAuth flow and need no OpenAI API key. Custom-model accounts use a provider credential that you supply.
+Install the built-in `codexuse` command from **Settings (⌘,) → General**. Windows 11 x64 and Ubuntu 24.04 stay on `7.3.2` until 8.x builds ship for those platforms.
 
-## Trial and Pro
+## Pricing
 
-Try every app feature for 7 days. After that, features lock until a Pro license is activated. Nothing is deleted, and there is no permanent free tier.
-
-Pro is a one-time lifetime license for up to 5 computers: $39 regular price, currently $19.50 with the code CODEXUSE50. There is a 30-day refund window. Account quotas and provider charges stay separate.
-
-Buy inside CodexUse to activate automatically. If you buy on the website, enter the license key from your Gumroad receipt in CodexUse. If you already paid, do not buy again.
+CodexUse 8.1 is **free on Apple Silicon Mac** — no trial countdown, no subscription, and no license gate. Existing CodexUse 7 Pro licenses carry over automatically and remain recognized in Settings.
 
 ## Links
 
-[Website](https://codexuse.com/) · [Getting started](https://codexuse.com/docs/getting-started/) · [Accounts](https://codexuse.com/docs/accounts/) · [Platforms](https://codexuse.com/docs/desktop/) · [Release notes](https://codexuse.com/releases/) · [Report an issue](https://github.com/hweihwang/codexuse-desktop-releases/issues)
+[Website](https://codexuse.com/) · [Getting started](https://codexuse.com/docs/getting-started/) · [Account Pool docs](https://codexuse.com/docs/accounts-pool/) · [Platform support](https://codexuse.com/docs/desktop/) · [Release notes](https://codexuse.com/releases/) · [Report an issue](https://github.com/hweihwang/codexuse-desktop-releases/issues)
+
+*Independent project. Not affiliated with OpenAI.*

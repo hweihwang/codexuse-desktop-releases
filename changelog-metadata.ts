@@ -4,6 +4,18 @@ type ReleaseMeta = {
 };
 
 export const RELEASE_META: Record<string, ReleaseMeta> = {
+  "8.1.2": {
+    date: "December 13, 2026",
+    headline: "Updates that recover from a failed download, and a quieter Keep Awake",
+  },
+  "8.1.1": {
+    date: "December 12, 2026",
+    headline: "Clean updates from 8.0, and Settings and Reload in the app menu",
+  },
+  "8.1.0": {
+    date: "December 12, 2026",
+    headline: "A redesigned desk with a docked Captain and live sessions",
+  },
   "8.0.1": {
     date: "December 12, 2026",
     headline: "Latest core, MCP connections, faster desk, and smarter captain",

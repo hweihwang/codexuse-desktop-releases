@@ -1,5 +1,39 @@
 # Changelog
 
+## 8.2.1
+
+Faster Desk triage, instant board updates, automatic window recovery when macOS WebKit crashes, a 20% smaller Mac app, and the latest headless core and Captain workflow upgrades for Apple Silicon Mac.
+
+### What's new
+
+- **Desk quick filter & live search**: filter tasks by **All**, **Unread**, or project/product chips, or press `f` / `⌘K` to search across task keys, titles, summaries, and open questions — automatically expanding collapsed sections when filtering.
+- **Instant reply triage & Send now**: replying to a `Needs you` card moves it to **Doing** in 0 ms and advances straight to the next decision card while a high-contrast floating bar holds **Send now** and **Undo** (without duplicating the open drawer's bar).
+- **1-second realtime board sync**: the Desk server now watches SQLite WAL changes directly on macOS so task comments, status moves, and Captain notes appear within ~1 second without waiting for checkpoints or polling.
+- **Waiting on schedule & multi-task workers**: tasks tagged **Waiting on schedule** sit cleanly under **Waiting** instead of cluttering **Doing**, workers touching multiple task keys link to every card they serve, approval-blocked workers highlight in red, and review URLs already shown as chips are no longer repeated inline.
+- **Updated Captain playbook**: new Captain homes default to parallel disjoint-scope workers, stacked branches via `--base-branch`, concise `<= 8`-line worker handoffs with full logs in `scratch/`, proof-first verification, risk-matched review depth, and whole-story checks before high-stakes asks.
+- **Latest headless core**: synced 124 upstream engine commits for faster Codex SSE streaming, faster diffs and thread search, improved plugin lifecycle handling, and verified Bun `1.4.5` across every workspace.
+- **Smaller Mac app & download**: trimmed unused files and cross-platform binaries out of the Desk bundle, cutting the installed app from 155.6 MB to 125.1 MB and the download archive from 44.9 MB to 36.5 MB.
+- **Small differential updates**: future macOS updates now ship binary patch files so in-app updates download a small delta instead of the full archive, automatically falling back to the full download if a patch cannot be applied.
+
+### What's fixed
+
+- **Blank window after WebKit crashes**: if the macOS WebView process crashes repeatedly and leaves the window blank, CodexUse now detects the stalled page within seconds and replaces the window at the same size, position, and open tab instead of staying blank until you quit.
+- **Keep your tab on reload**: the window URL now tracks your active tab (Desk, Sessions, or Pool) so automatic WebKit reloads land back where you were.
+- **ChatGPT account sign-in dialog**: fixed a status mismatch (`complete` / `error`) that kept the sign-in overlay open after connecting an account; added one-click **Copy code & open OpenAI**, automatic dialog dismissal as soon as the account connects, and direct launch from Desk's first-steps card.
+- **Starting Captain & Codex CLI setup**: clicking **Start Captain** now surfaces real startup errors inline instead of failing silently, detects when the Codex CLI is missing or outdated, and offers a one-click **Install Codex CLI** button that wakes Captain automatically once installed.
+- **Captain-first Desk**: removed the standalone **New task** button and modal so all work flows cleanly through Captain.
+- **Automation runs with child threads**: an idle automation run is no longer auto-archived while a child thread it spawned is still running.
+- **Dark-mode contrast**: floating and inline pending-reply bars keep crisp high-contrast text and actions in both Light and Dark themes.
+
+### Good to know
+
+- On `8.1.0` and `8.1.1`, if the download of this update fails, **Install update** does nothing: click **Check for updates** again after two minutes, or wait for the automatic check.
+
+### Platform note
+
+- **macOS (Apple Silicon)** receives `8.2.1` (signed & notarized DMG, automatic in-app updates from every earlier version, `7.3.2` and later).
+- **Windows and Linux** stay on `7.3.2` for now; their assets are carried forward byte-identical from `v8.1.2`.
+
 ## 8.1.2
 
 Fixes for CodexUse 8.1 on Apple Silicon Mac: updates that recover from a failed download, a **Check for updates** button that always checks, and a quieter Keep Awake.

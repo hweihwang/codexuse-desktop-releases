@@ -4,6 +4,10 @@ type ReleaseMeta = {
 };
 
 export const RELEASE_META: Record<string, ReleaseMeta> = {
+  "8.2.1": {
+    date: "December 15, 2026",
+    headline: "Desk filters & search, instant reply triage, automatic window recovery, and a smaller Mac app",
+  },
   "8.1.2": {
     date: "December 13, 2026",
     headline: "Updates that recover from a failed download, and a quieter Keep Awake",

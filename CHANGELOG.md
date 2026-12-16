@@ -1,5 +1,28 @@
 # Changelog
 
+## 8.2.2
+
+Import your existing CodexUse 7 and local Codex conversations into Desk on Apple Silicon Mac, without modifying your 7.x files.
+
+### What's new
+
+- **Import threads from CodexUse 7 and `~/.codex`**: open **Import threads** in **Sessions** to scan conversations from CodexUse 7 profiles (`~/.codexuse/p/*` and `profile-homes/*`) and local `~/.codex`, filter or search them, and pick which ones to copy into Desk with their message and command history so you can continue right where you left off.
+- **Keep imported threads visible**: imported chats appear in their own **Imported threads** section in **Sessions** regardless of age, and CodexUse 7 threads are forked into `~/.codex` under their own titles while leaving your original 7.x folders read-only.
+- **Resume CodexUse 7 threads seamlessly**: continuing an imported thread created with an older CodexUse 7 provider automatically migrates it to your active Codex setup.
+
+### What's fixed
+
+- **Keep CodexUse 7 state untouched on startup**: reading CodexUse 7's profile and state database now works from a temporary copy instead of opening it in place, preventing SQLite `-wal` and `-shm` files from being created or modified inside your 7.x folder.
+
+### Good to know
+
+- On `8.1.0` and `8.1.1`, if the download of this update fails, **Install update** does nothing: click **Check for updates** again after two minutes, or wait for the automatic check.
+
+### Platform note
+
+- **macOS (Apple Silicon)** receives `8.2.2` (signed & notarized DMG, automatic in-app updates from every earlier version, `7.3.2` and later).
+- **Windows and Linux** stay on `7.3.2` for now; their assets are carried forward byte-identical from `v8.2.1`.
+
 ## 8.2.1
 
 Faster Desk triage, instant board updates, automatic window recovery when macOS WebKit crashes, a 20% smaller Mac app, and the latest headless core and Captain workflow upgrades for Apple Silicon Mac.

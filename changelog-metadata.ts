@@ -4,6 +4,10 @@ type ReleaseMeta = {
 };
 
 export const RELEASE_META: Record<string, ReleaseMeta> = {
+  "8.2.2": {
+    date: "December 16, 2026",
+    headline: "Import CodexUse 7 and local Codex threads into Desk, and keep 7.x files untouched",
+  },
   "8.2.1": {
     date: "December 15, 2026",
     headline: "Desk filters & search, instant reply triage, automatic window recovery, and a smaller Mac app",

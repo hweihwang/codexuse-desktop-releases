@@ -4,6 +4,10 @@ type ReleaseMeta = {
 };
 
 export const RELEASE_META: Record<string, ReleaseMeta> = {
+  "8.3.0": {
+    date: "December 18, 2026",
+    headline: "Live Factory Pulse Strip, 1-click Software Factory missions, latest headless engine & Electrobun runtime",
+  },
   "8.2.2": {
     date: "December 16, 2026",
     headline: "Import CodexUse 7 and local Codex threads into Desk, and keep 7.x files untouched",

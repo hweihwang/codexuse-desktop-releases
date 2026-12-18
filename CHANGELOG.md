@@ -1,5 +1,32 @@
 # Changelog
 
+## 8.3.0
+
+Turn Desk into a live software factory command center on Apple Silicon Mac: see running and stalled workers, 24h output, and account pool runway at a glance, kick off recurring missions in one click, and run on the latest headless engine and Electrobun runtime.
+
+### What's new
+
+- **Live Factory Pulse Strip in Desk**: track active workers, stalled-worker alerts with one-click jump into the stuck session, open **Needs you** decisions, tasks shipped in the last 24 hours, and your active ChatGPT account pool runway right at the top of Desk.
+- **One-click Software Factory missions**: launch four structured Captain workflows straight from Desk — **Ship a feature**, **Fix a bug (repro first)**, **Audit & harden repo**, and **Parallel cleanup** — instead of writing boilerplate prompts.
+- **Updated Startup-Velocity Captain playbook**: new Captain homes default to tight scope-splitting across parallel workers, concise `<= 8`-line handoffs, proof-first checks before asking for approval, and clear one-way-door escalations.
+- **Latest headless engine**: synced 22 upstream engine commits bringing the MCP gateway, plugin runtime V2 context, and task/session reliability improvements.
+- **Upgraded desktop runtime & dependencies**: moved to Electrobun `2.0.9-beta.36` with macOS 13.0 minimum-OS normalization for bundled native helpers, Bun `1.4.5`, Hono 5, SQLite `3.54.1` (`better-sqlite3` `13.2.0`), and refreshed workspace packages across the app.
+
+### What's fixed
+
+- **Desk startup `host_unavailable` 502**: fixed a startup race where Codex CLI status requests fired before the local host finished connecting on launch.
+- **SQLite 3.54 JSON pruning compatibility**: wrapped scalar JSON array subqueries during provider env and diff retention cleanup so SQLite `3.54.1` preserves structured JSON arrays cleanly.
+- **Account pool sign-in state sync**: derived connected-account state directly in the Pool sign-in dialog to avoid redundant effect updates when closing after sign-in.
+
+### Good to know
+
+- On `8.1.0` and `8.1.1`, if the download of this update fails, **Install update** does nothing: click **Check for updates** again after two minutes, or wait for the automatic check.
+
+### Platform note
+
+- **macOS (Apple Silicon)** receives `8.3.0` (signed & notarized DMG, differential patch from `8.2.2`, and automatic in-app updates from every earlier version, `7.3.2` and later).
+- **Windows and Linux** stay on `7.3.2` for now; their assets are carried forward byte-identical from `v8.2.2`.
+
 ## 8.2.2
 
 Import your existing CodexUse 7 and local Codex conversations into Desk on Apple Silicon Mac, without modifying your 7.x files.

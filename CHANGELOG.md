@@ -1,5 +1,35 @@
 # Changelog
 
+## 8.4.0
+
+A calmer Desk and safer updates on Apple Silicon Mac: **Needs you** holds only real questions, the Captain picks up its newest rules in homes you have not edited, and every update is checked before it replaces the app.
+
+### What's new
+
+- **Needs you means a question for you**: a task lands in **Needs you** only while the Captain asks you something (a decision, a step only your hands can do, or something to read). A label or a "waiting on you" line no longer parks tasks there, and the Captain is refused when it tries to wait on you without asking.
+- **Captain rules that keep up**: a Captain home you never edited now moves to the newest `CAPTAIN.md` and skills on its own, in one commit you can see and revert in the home's git history. Files you edited stay exactly as they are.
+- **Sharper Captain playbook**: the Captain does the work it can do instead of handing it to you, makes its own pick the first option, says which task waits on which, finishes two or three outcomes before starting more, proves updates, signing and first launch by running the built app, and uses reminders instead of waiting in a shell.
+- **Phone board matches the Mac**: the paired phone board now reads tasks with exactly the same rules as Desk on the Mac.
+- **Latest runtime and packages**: Electrobun `2.0.9-beta.39`, Bun `1.5.0`, Hono `5.0.4`, and refreshed workspace packages.
+
+### What's fixed
+
+- **An update that fails quietly is reported**: when the update engine finishes without installing, CodexUse now says why and keeps running, instead of looking like it is restarting.
+- **Every downloaded update is checked before it installs**: the staged app must carry CodexUse's Apple signature and app identifier, sealed whole; otherwise nothing is replaced and Settings explains why.
+- **A way out after any failed install**: every install failure now offers the installer from codexuse.com, not only failed downloads.
+- **No more empty leftovers next to the app**: empty `CodexUse.app.prepared-…` folders left by earlier updates are cleaned up.
+- **No Inspect Element in release builds**: right-clicking a text field no longer offers the web inspector.
+- **Silent Captain turns stay silent**: a Captain reply that starts with `NO_REPLY` no longer shows up as chat or worker activity.
+
+### Good to know
+
+- On `8.1.0` and `8.1.1`, if the download of this update fails, **Install update** does nothing: click **Check for updates** again after two minutes, or wait for the automatic check.
+
+### Platform note
+
+- **macOS (Apple Silicon)** receives `8.4.0` (signed & notarized DMG, differential patch from `8.3.0`, and automatic in-app updates from every earlier version, `7.3.2` and later). Before release, `8.4.0` also updated itself to a newer test build, so its own updater is proven too.
+- **Windows and Linux** stay on `7.3.2` for now; their assets are carried forward byte-identical from `v8.3.0`.
+
 ## 8.3.0
 
 Turn Desk into a live software factory command center on Apple Silicon Mac: see running and stalled workers, 24h output, and account pool runway at a glance, kick off recurring missions in one click, and run on the latest headless engine and Electrobun runtime.

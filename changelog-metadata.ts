@@ -4,6 +4,10 @@ type ReleaseMeta = {
 };
 
 export const RELEASE_META: Record<string, ReleaseMeta> = {
+  "8.4.0": {
+    date: "December 22, 2026",
+    headline: "Needs you holds only real questions, Captain rules that keep up, and every update checked before it installs",
+  },
   "8.3.0": {
     date: "December 18, 2026",
     headline: "Live Factory Pulse Strip, 1-click Software Factory missions, latest headless engine & Electrobun runtime",

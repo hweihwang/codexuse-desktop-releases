@@ -1,5 +1,26 @@
 # Changelog
 
+## 8.4.1
+
+Fixes **Import threads** on Apple Silicon Mac: reads old Codex chat files directly across every format Codex has used, keeps going when one chat fails, and leaves your original files untouched.
+
+### What's fixed
+
+- **Reads old chats directly**: **Import threads** reads old chat files straight from all CodexUse 7 account folders and `~/.codex`, in every format Codex has used. Tested with chats written by 12 Codex versions.
+- **Damaged or missing parts no longer block the chat**: if part of a chat is gone or damaged, the rest still comes in with a notice in the chat.
+- **Per-chat results**: each chat shows its own result, and one failure no longer stops the others.
+- **Original files stay untouched**: old chat files are only read, never changed; the import writes new copies to `~/.codex/sessions`.
+
+### Good to know
+
+- **Imported copy titles**: Codex itself names each imported copy in `~/.codex/sessions` after its first message; Desk keeps the right title.
+- On `8.1.0` and `8.1.1`, if the download of this update fails, **Install update** does nothing: click **Check for updates** again after two minutes, or wait for the automatic check.
+
+### Platform note
+
+- **macOS (Apple Silicon)** receives `8.4.1` (signed & notarized DMG, differential patch from `8.4.0`, and automatic in-app updates from every earlier version, `7.3.2` and later).
+- **Windows and Linux** stay on `7.3.2` for now; their assets are carried forward byte-identical from `v8.4.0`.
+
 ## 8.4.0
 
 A calmer Desk and safer updates on Apple Silicon Mac: **Needs you** holds only real questions, the Captain picks up its newest rules in homes you have not edited, and every update is checked before it replaces the app.

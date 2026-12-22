@@ -4,6 +4,10 @@ type ReleaseMeta = {
 };
 
 export const RELEASE_META: Record<string, ReleaseMeta> = {
+  "8.4.1": {
+    date: "December 22, 2026",
+    headline: "Import threads reads old Codex chats in every format, and shows a result for each",
+  },
   "8.4.0": {
     date: "December 22, 2026",
     headline: "Needs you holds only real questions, Captain rules that keep up, and every update checked before it installs",

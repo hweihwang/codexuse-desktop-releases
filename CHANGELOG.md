@@ -1,5 +1,29 @@
 # Changelog
 
+## 8.4.2
+
+On Apple Silicon Mac, updates now install when you quit, no update button needed.
+
+### What's new
+
+- A downloaded update installs on CodexUse > Quit, Cmd-Q, or menu bar Quit. The app stays closed and opens updated next time.
+- After a Mac restart, log-out, or Dock Quit, it installs when you reopen, taking about 2 seconds longer.
+- If an update can't install, your current version keeps working and CodexUse tells you once.
+- Settings > Updates says what's happening in one plain sentence, and why a download or install failed.
+
+### What's fixed
+
+- Reopening right after Relaunch could bring back the old version. It now waits and opens the new one; rarely, one more click.
+- Updates failed after a first DMG install until you closed the "CodexUse Setup" window. Fixed.
+
+### Good to know
+
+This starts with the update after 8.4.2. To get 8.4.2 itself, press the update button once more.
+
+### Platform note
+
+macOS (Apple Silicon) gets 8.4.2. Windows and Linux stay on 7.3.2 for now.
+
 ## 8.4.1
 
 Fixes **Import threads** on Apple Silicon Mac: reads old Codex chat files directly across every format Codex has used, keeps going when one chat fails, and leaves your original files untouched.

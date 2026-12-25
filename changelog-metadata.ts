@@ -4,6 +4,10 @@ type ReleaseMeta = {
 };
 
 export const RELEASE_META: Record<string, ReleaseMeta> = {
+  "8.5.0": {
+    date: "December 25, 2026",
+    headline: "A resizable list on the left and one full page on the right, one Captain chat, and model, reasoning and speed per chat",
+  },
   "8.4.2": {
     date: "December 23, 2026",
     headline: "Updates install when you quit, no update button needed",

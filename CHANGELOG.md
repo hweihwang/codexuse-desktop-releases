@@ -1,5 +1,32 @@
 # Changelog
 
+## 8.5.0
+
+CodexUse 8.5 replaces the side panel and drawer with a resizable list on the left and one full page on the right.
+
+### What's new
+
+- Pick model, reasoning, and speed per chat anytime. Type `/` for commands (`/plan`, `/goal`), `$` for skills, `@` for files, or add pictures.
+- Messages reach Codex while it runs, with **Stop** in the same box. Tables scroll, code has a copy button, and file changes show in color.
+- Questions show answer buttons and open the next one after you reply. Undo lasts four seconds; written answers can include pictures.
+- Unread task updates stay in New replies, synced with your paired phone. Writing on a task goes straight to its session or Captain.
+- Captain is now one chat, not two. It runs workers side by side, groups questions, and asks only before things you cannot undo.
+
+### What's gone
+
+- The New task form is gone. Use the box and folder picker under the list. Edit or delete tasks on their page.
+- Tracking and Waiting on others are gone. Desk now uses New replies, Needs you, Running now, Up next, Later, and Just done.
+- `/` no longer jumps to Captain; `f` and `Cmd K` no longer filter. With an empty text box, arrow keys move, `Cmd Return` picks the first answer, `Cmd Z` undoes, and `Escape` goes back.
+
+### Good to know
+
+- Your chats, tasks, accounts, settings, and edited Captain files all stay.
+- From 8.4.2, updates install when you quit or in **Settings** > **Updates**.
+
+### Platform note
+
+CodexUse 8.5 runs on Apple Silicon Macs (macOS 13+); Windows and Linux stay on 7.3.2.
+
 ## 8.4.2
 
 On Apple Silicon Mac, updates now install when you quit, no update button needed.
